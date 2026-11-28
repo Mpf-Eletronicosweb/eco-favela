@@ -170,3 +170,27 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 });
+    /* 7. ENVIO DO FORMULÁRIO */
+  const form = document.getElementById('volunteerForm');
+  const successMsg = document.getElementById('formSuccess');
+  
+  if (form && successMsg) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault(); 
+      
+      // 1. Alerta (o que você já viu e gostou)
+      alert('✅ Cadastro realizado com sucesso!\n\nObrigado por se juntar ao EcoFavela! Em breve entraremos em contato.');
+      
+      // 2. Mostra a frase verde na tela
+      successMsg.textContent = '✅ Cadastro realizado com sucesso! Obrigado por se juntar ao EcoFavela!';
+      successMsg.classList.add('show');
+      
+      // 3. Limpa os campos
+      form.reset();
+      
+      // 4. Esconde a frase verde depois de 6 segundos
+      setTimeout(() => {
+        successMsg.classList.remove('show');
+      }, 6000);
+    });
+  }
