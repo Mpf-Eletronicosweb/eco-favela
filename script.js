@@ -1,9 +1,4 @@
-/* =====================================================
-   EcoFavela – Lógica do Site (Versão Final)
-   ===================================================== */
-
 document.addEventListener('DOMContentLoaded', () => {
-
   /* 1. MENU HAMBÚRGUER */
   const hamburger = document.getElementById('hamburger');
   const nav = document.getElementById('nav');
@@ -169,8 +164,7 @@ document.addEventListener('DOMContentLoaded', () => {
     backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   }
 
-});
-    /* 7. ENVIO DO FORMULÁRIO */
+  /* 7. ENVIO DO FORMULÁRIO (ALERTA + MENSAGEM VERDE) */
   const form = document.getElementById('volunteerForm');
   const successMsg = document.getElementById('formSuccess');
   
@@ -178,19 +172,20 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', (e) => {
       e.preventDefault(); 
       
-      // 1. Alerta (o que você já viu e gostou)
+      // 1. Dispara o Alerta do Navegador
       alert('✅ Cadastro realizado com sucesso!\n\nObrigado por se juntar ao EcoFavela! Em breve entraremos em contato.');
       
       // 2. Mostra a frase verde na tela
       successMsg.textContent = '✅ Cadastro realizado com sucesso! Obrigado por se juntar ao EcoFavela!';
       successMsg.classList.add('show');
       
-      // 3. Limpa os campos
+      // 3. Limpa todos os campos do formulário
       form.reset();
       
-      // 4. Esconde a frase verde depois de 6 segundos
+      // 4. Esconde a frase verde depois de 8 segundos
       setTimeout(() => {
         successMsg.classList.remove('show');
-      }, 6000);
+      }, 8000);
     });
   }
+});

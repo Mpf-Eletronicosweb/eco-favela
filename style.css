@@ -230,3 +230,33 @@ ul { list-style: none; }
   .slide { height: 320px; }
   .carousel-btn { width: 38px; height: 38px; }
 }
+/* ============ QR CODE ============ */
+.qr-code-container {
+  text-align: center;
+  margin-top: 3rem;
+  padding: 2rem;
+  background-color: var(--branco);
+  border-radius: var(--radius);
+  box-shadow: var(--sombra);
+  border: 2px dashed var(--verde);
+  max-width: 400px;
+  margin-inline: auto;
+}
+
+.qr-text {
+  font-size: 1.1rem;
+  color: var(--verde-escuro);
+  margin-bottom: 1rem;
+}
+
+.qr-image {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.qr-image:hover {
+  transform: scale(1.05);
+}
